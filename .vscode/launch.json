@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Expo App",
+      "type": "pwa-node",
+      "request": "attach",
+      "port": 8082,
+      "restart": true,
+      "trace": true,
+      "timeout": 30000,
+      "sourceMaps": true,
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
